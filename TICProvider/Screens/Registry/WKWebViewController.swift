@@ -34,7 +34,7 @@ class WKWebViewController: BaseViewController,Storyboarded {
     fileprivate func loadHTMPPage(){
         if webViewType == WebViewType.TC{
             lblTitle?.text = "Terms & Condition"
-            webView.load(URLRequest(url: URL(string: "https://mrknowitalltowingpage.com/terms-of-use")!))
+            webView.load(URLRequest(url: URL(string: "https://tapitcleanit.com/terms-of-use")!))
 
             
 //            if let htmlPath = Bundle.main.path(forResource: "terms", ofType: "pdf") {
@@ -56,7 +56,7 @@ class WKWebViewController: BaseViewController,Storyboarded {
         {
             lblTitle?.text = "FAQ’s"
             
-            webView.load(URLRequest(url: URL(string: "https://mrknowitalltowingpage.com/faq/")!))
+            webView.load(URLRequest(url: URL(string: "https://mrknowitalltowingpage.com/faq")!))
             
 //            if let htmlPath = Bundle.main.path(forResource: "faq", ofType: "html") {
 //                let url = URL(fileURLWithPath: htmlPath)
