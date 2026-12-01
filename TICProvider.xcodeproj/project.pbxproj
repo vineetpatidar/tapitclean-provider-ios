@@ -99,6 +99,7 @@
 		8813709C2F37AF0100E06C90 /* PlansViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8813709B2F37AF0100E06C90 /* PlansViewController.swift */; };
 		8813709E2F390B6A00E06C90 /* InAppPurchaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8813709D2F390B6A00E06C90 /* InAppPurchaseViewController.swift */; };
 		8829B9B72E0B8AF10056D283 /* RCSuccessViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8829B9B62E0B8AF10056D283 /* RCSuccessViewController.swift */; };
+		883A893430BC4CE500CCB745 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 883A893330BC4CE500CCB745 /* SceneDelegate.swift */; };
 		8886987D2DF2945400D9F6EB /* SubscriptionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8886987C2DF2945400D9F6EB /* SubscriptionManager.swift */; };
 		8899CDAD2F39EE9700651E06 /* SubscriptionsCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 8899CDAC2F39EE9700651E06 /* SubscriptionsCell.xib */; };
 		8899CDAE2F39EE9700651E06 /* SubscriptionsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8899CDAB2F39EE9700651E06 /* SubscriptionsCell.swift */; };
@@ -226,6 +227,7 @@
 		8813709B2F37AF0100E06C90 /* PlansViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlansViewController.swift; sourceTree = "<group>"; };
 		8813709D2F390B6A00E06C90 /* InAppPurchaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InAppPurchaseViewController.swift; sourceTree = "<group>"; };
 		8829B9B62E0B8AF10056D283 /* RCSuccessViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RCSuccessViewController.swift; sourceTree = "<group>"; };
+		883A893330BC4CE500CCB745 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		8886987C2DF2945400D9F6EB /* SubscriptionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionManager.swift; sourceTree = "<group>"; };
 		8899CDAB2F39EE9700651E06 /* SubscriptionsCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionsCell.swift; sourceTree = "<group>"; };
 		8899CDAC2F39EE9700651E06 /* SubscriptionsCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SubscriptionsCell.xib; sourceTree = "<group>"; };
@@ -313,6 +315,7 @@
 				1A434ED62B2DB0E5003CC180 /* Info.plist */,
 				BF8393B12BCC404A004F61A9 /* PrivacyInfo.xcprivacy */,
 				1A434F242B2DB5C6003CC180 /* GoogleService-Info.plist */,
+				883A893330BC4CE500CCB745 /* SceneDelegate.swift */,
 			);
 			path = TICProvider;
 			sourceTree = "<group>";
@@ -765,6 +768,7 @@
 				1A434EED2B2DB0E5003CC180 /* AppGuide.swift in Sources */,
 				1A434F122B2DB0E6003CC180 /* TrackingCell.swift in Sources */,
 				1A434EE92B2DB0E5003CC180 /* View+Shadow.swift in Sources */,
+				883A893430BC4CE500CCB745 /* SceneDelegate.swift in Sources */,
 				1A434EE42B2DB0E5003CC180 /* String+Extensions.swift in Sources */,
 				8899CDAE2F39EE9700651E06 /* SubscriptionsCell.swift in Sources */,
 				BFE56B132BAAEF8E0055DB60 /* DiagnosisGPSViewController.swift in Sources */,
@@ -966,11 +970,10 @@
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Photo library access is needed for your profile photo. Ensure trust by letting customers recognize you during pickups.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UIRequiresFullScreen = NO;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1015,11 +1018,10 @@
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Photo library access is needed for your profile photo. Ensure trust by letting customers recognize you during pickups.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UIRequiresFullScreen = NO;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

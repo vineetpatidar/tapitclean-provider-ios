@@ -78,13 +78,13 @@ class AddressViewModel {
     
     func prepareInfo(dictInfo : [String :String])-> [AddressTypeModel]  {
         
-        infoArray.append(AddressTypeModel(type: .address1, placeholder: NSLocalizedString("Enter", comment: ""), value: addressModel?.address1 ?? "", header: "Address"))
+        infoArray.append(AddressTypeModel(type: .address1, placeholder: NSLocalizedString("Enter Address", comment: ""), value: addressModel?.address1 ?? "", header: "Address"))
         
-        infoArray.append(AddressTypeModel(type: .city, placeholder: NSLocalizedString("Enter", comment: ""), value: addressModel?.city ?? "", header: "City"))
+        infoArray.append(AddressTypeModel(type: .city, placeholder: NSLocalizedString("Enter City", comment: ""), value: addressModel?.city ?? "", header: "City"))
         
-        infoArray.append(AddressTypeModel(type: .state, placeholder: NSLocalizedString("Select", comment: ""), value: addressModel?.state ?? "", header: "State"))
+        infoArray.append(AddressTypeModel(type: .state, placeholder: NSLocalizedString("Enter State", comment: ""), value: addressModel?.state ?? "", header: "State"))
         
-        infoArray.append(AddressTypeModel(type: .postalCode, placeholder: NSLocalizedString("Enter", comment: ""), value: "", header: "Postal Code"))
+        infoArray.append(AddressTypeModel(type: .postalCode, placeholder: NSLocalizedString("Enter Postal Code", comment: ""), value: "", header: "Postal Code"))
         
         infoArray.append(AddressTypeModel(type: .country, placeholder: NSLocalizedString("Enter", comment: ""), value: "", header: "Country"))
         

@@ -36,7 +36,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate, CLLocationManagerDelegate
             options: authOptions) { _, _ in }
         application.registerForRemoteNotifications()
         
-        autoLogin()
+        // The scene delegate creates the window before starting login routing.
         return true
     }
     
@@ -66,6 +66,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate, CLLocationManagerDelegate
     // Mark : get app version
     
     public func autoLogin(){
+        guard let window = window else { return }
         if CurrentUserInfo.userId != nil, let currentUser = Auth.auth().currentUser {
             let navController = UINavigationController()
             navController.navigationBar.isHidden = true
@@ -99,24 +100,15 @@ class AppDelegate: UIResponder, UIApplicationDelegate, CLLocationManagerDelegate
             coordinator?.goToMobileNUmber()
         }
         
-        if(window != nil){
-            window?.rootViewController = coordinator?.navigationController
-        }
-        else{
-            window = UIWindow(frame: UIScreen.main.bounds)
-            window?.rootViewController = coordinator?.navigationController
-            window?.makeKeyAndVisible()
-        }
-        
-        if #available(iOS 13.0, *) {
-            window?.overrideUserInterfaceStyle = .light
-        }
+        window.rootViewController = coordinator?.navigationController
+        window.overrideUserInterfaceStyle = .light
+        window.makeKeyAndVisible()
         
         let sideMenuViewController = SideMenuTableViewController()
         SideMenuManager.default.leftMenuNavigationController = UISideMenuNavigationController(rootViewController: sideMenuViewController)
         sideMenuViewController.coordinator = coordinator
         
-        SideMenuManager.default.addPanGestureToPresent(toView: self.window!)
+        SideMenuManager.default.addPanGestureToPresent(toView: window)
         SideMenuManager.default.menuWidth = (self.window?.rootViewController?.view.frame.size.width ?? 350) - 100
         
     }

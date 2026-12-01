@@ -59,6 +59,9 @@ class SigninCell: ReusableTableViewCell {
     func commiAddressInit<T>(_ dictionary :T){
         
         if let dict = dictionary as? AddressTypeModel{
+            // Address forms have a black background, unlike the other sign-in cell uses.
+            bgView.layer.borderColor = UIColor.lightGray.cgColor
+            headerLabel.textColor = .white
             textFiled.text = dict.value
             textFiled.textColor = .white
             textFiled.placeholder = dict.placeholder
